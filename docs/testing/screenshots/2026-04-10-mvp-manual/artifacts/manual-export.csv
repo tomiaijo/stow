@@ -1,0 +1,4 @@
+sku,recommended_qty,unit_cost,spend,current_cover_days,projected_cover_days_after_order,projected_stockout_date_if_no_order,stockout_risk,reason
+ALP-ROPE-01,36,EUR 5.00,EUR 180.00,1.8d,12.9d,2026-03-29,100%,Cash budget keeps the recommendation focused on the highest-value units.
+CIT-KIT-03,0,EUR 3.50,EUR 0.00,4d,10.7d,2026-04-04,100%,Budget is better spent on higher-return SKUs.
+BRC-CRATE-02,0,EUR 12.00,EUR 0.00,25.2d,29.2d,2026-04-22,0%,Current stock already covers the protection window.

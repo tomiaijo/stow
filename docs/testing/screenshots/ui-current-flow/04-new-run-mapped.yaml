@@ -1,0 +1,313 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - paragraph [ref=e6]: Stow
+        - heading "Buy plan" [level=1] [ref=e7]
+        - paragraph [ref=e8]: Queue the supplier, inspect the blocker, release the order.
+      - navigation [ref=e9]:
+        - paragraph [ref=e10]: Views
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link "Runs" [ref=e13] [cursor=pointer]:
+              - /url: /runs
+          - listitem [ref=e14]:
+            - link "Queue run" [ref=e15] [cursor=pointer]:
+              - /url: /runs/new
+          - listitem [ref=e16]:
+            - link "Result sample" [ref=e17] [cursor=pointer]:
+              - /url: /runs/22222222-2222-2222-2222-222222222222
+      - generic [ref=e18]:
+        - paragraph [ref=e19]: Run shape
+        - paragraph [ref=e20]: Four source files in. One order out.
+    - main [ref=e21]:
+      - generic [ref=e24]:
+        - generic [ref=e26]:
+          - generic [ref=e29]:
+            - paragraph [ref=e30]: Current limiter
+            - generic [ref=e31]:
+              - heading "One supplier at a time" [level=2] [ref=e32]
+              - paragraph [ref=e33]: Load the four source files, confirm the supplier, and queue one order run at a time.
+          - generic [ref=e34]: Queue
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - heading "Queue a supplier run" [level=2] [ref=e37]
+            - paragraph [ref=e38]: Upload sales, stock, inbound, and item master. Then queue the run.
+          - complementary [ref=e39]:
+            - paragraph [ref=e40]: Need before queueing
+            - paragraph [ref=e41]: Four matched files, one supplier, one budget, and a clean workspace target.
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - heading "Upload source files" [level=3] [ref=e47]
+                - paragraph [ref=e48]: Drop one workbook or separate exports. We'll map them to the four required inputs.
+              - generic [ref=e49]: 4 / 4 matched
+            - generic [ref=e50]:
+              - paragraph [ref=e52]: 4 files loaded. CSV, TSV, and spreadsheets all work.
+              - generic [ref=e53]:
+                - button "Add files" [ref=e54]
+                - button "Clear all" [ref=e55]
+          - generic [ref=e56]:
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - paragraph [ref=e60]: Queue details
+                - heading "Supplier, budget, service level" [level=3] [ref=e61]
+              - generic [ref=e62]:
+                - paragraph [ref=e63]: Save into
+                - paragraph [ref=e64]: No workspace selected yet.
+                - paragraph [ref=e65]: Set up a workspace name in this browser before you continue.
+              - generic [ref=e66]:
+                - text: Supplier
+                - combobox "Supplier" [ref=e67]:
+                  - option "North Dock Supply" [selected]
+                  - option "Harbor Side Outlet"
+                  - option "Anchor Ridge Imports"
+              - generic [ref=e68]:
+                - generic [ref=e69]:
+                  - text: Cash budget
+                  - textbox "Cash budget" [ref=e70]: "180"
+                - generic [ref=e71]:
+                  - text: Review period (days)
+                  - textbox "Review period (days)" [ref=e72]: "14"
+              - generic [ref=e73]:
+                - generic [ref=e74]:
+                  - text: Target service level
+                  - textbox "Target service level" [ref=e75]: 95%
+                - generic [ref=e76]:
+                  - text: Risk mode
+                  - generic [ref=e77]:
+                    - button "Conservative" [ref=e78]
+                    - button "Aggressive" [ref=e79]
+              - generic [ref=e80]:
+                - paragraph [ref=e81]: 4 of 4 inputs matched
+                - paragraph [ref=e82]: We matched item_master.csv to Item master.
+              - button "Queue run" [ref=e83]
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - paragraph [ref=e88]: Added files
+                - generic [ref=e89]:
+                  - article [ref=e145]:
+                    - generic [ref=e146]:
+                      - paragraph [ref=e147]: sales.csv
+                      - generic [ref=e148]: Matched
+                    - paragraph [ref=e149]: Matched to Sales history.
+                  - article [ref=e150]:
+                    - generic [ref=e151]:
+                      - paragraph [ref=e152]: inventory.csv
+                      - generic [ref=e153]: Matched
+                    - paragraph [ref=e154]: Matched to Inventory on hand.
+                  - article [ref=e155]:
+                    - generic [ref=e156]:
+                      - paragraph [ref=e157]: inbound.csv
+                      - generic [ref=e158]: Matched
+                    - paragraph [ref=e159]: Matched to Open inbound.
+                  - article [ref=e160]:
+                    - generic [ref=e161]:
+                      - paragraph [ref=e162]: item_master.csv
+                      - generic [ref=e163]: Matched
+                    - paragraph [ref=e164]: Matched to Item master.
+              - generic [ref=e91]:
+                - paragraph [ref=e93]: Required files
+                - generic [ref=e94]:
+                  - article [ref=e95]:
+                    - generic [ref=e96]:
+                      - generic [ref=e97]:
+                        - heading "Sales history" [level=3] [ref=e99]
+                        - generic [ref=e100]: Ready
+                      - paragraph [ref=e101]: Recent sales by SKU and day.
+                      - generic [ref=e165]:
+                        - paragraph [ref=e166]: "Detected headers: sku, date, units_sold"
+                        - paragraph [ref=e167]: Matched from common column names.
+                        - generic [ref=e168]:
+                          - generic [ref=e169]:
+                            - text: sku
+                            - combobox "sku" [ref=e170]:
+                              - option "Select column"
+                              - option "sku" [selected]
+                              - option "date"
+                              - option "units_sold"
+                          - generic [ref=e171]:
+                            - text: date
+                            - combobox "date" [ref=e172]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "date" [selected]
+                              - option "units_sold"
+                          - generic [ref=e173]:
+                            - text: units_sold
+                            - combobox "units_sold" [ref=e174]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "date"
+                              - option "units_sold" [selected]
+                        - paragraph [ref=e175]: Required columns are mapped for this file.
+                    - generic [ref=e103]:
+                      - paragraph [ref=e104]: Source file
+                      - paragraph [ref=e176]: sales.csv
+                      - paragraph [ref=e177]: 84 rows detected
+                  - article [ref=e105]:
+                    - generic [ref=e106]:
+                      - generic [ref=e107]:
+                        - heading "Inventory on hand" [level=3] [ref=e109]
+                        - generic [ref=e110]: Ready
+                      - paragraph [ref=e111]: Current stock on hand by SKU.
+                      - generic [ref=e178]:
+                        - paragraph [ref=e179]: "Detected headers: sku, on_hand"
+                        - paragraph [ref=e180]: Matched from common column names.
+                        - generic [ref=e181]:
+                          - generic [ref=e182]:
+                            - text: sku
+                            - combobox "sku" [ref=e183]:
+                              - option "Select column"
+                              - option "sku" [selected]
+                              - option "on_hand"
+                          - generic [ref=e184]:
+                            - text: on_hand
+                            - combobox "on_hand" [ref=e185]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "on_hand" [selected]
+                        - paragraph [ref=e186]: Required columns are mapped for this file.
+                    - generic [ref=e113]:
+                      - paragraph [ref=e114]: Source file
+                      - paragraph [ref=e187]: inventory.csv
+                      - paragraph [ref=e188]: 4 rows detected
+                  - article [ref=e115]:
+                    - generic [ref=e116]:
+                      - generic [ref=e117]:
+                        - heading "Open inbound" [level=3] [ref=e119]
+                        - generic [ref=e120]: Ready
+                      - paragraph [ref=e121]: Open inbound stock with expected arrival dates.
+                      - generic [ref=e189]:
+                        - paragraph [ref=e190]: "Detected headers: sku, qty, eta_date"
+                        - paragraph [ref=e191]: Matched from common column names.
+                        - generic [ref=e192]:
+                          - generic [ref=e193]:
+                            - text: sku
+                            - combobox "sku" [ref=e194]:
+                              - option "Select column"
+                              - option "sku" [selected]
+                              - option "qty"
+                              - option "eta_date"
+                          - generic [ref=e195]:
+                            - text: qty
+                            - combobox "qty" [ref=e196]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "qty" [selected]
+                              - option "eta_date"
+                          - generic [ref=e197]:
+                            - text: eta_date
+                            - combobox "eta_date" [ref=e198]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "qty"
+                              - option "eta_date" [selected]
+                        - paragraph [ref=e199]: Required columns are mapped for this file.
+                    - generic [ref=e123]:
+                      - paragraph [ref=e124]: Source file
+                      - paragraph [ref=e200]: inbound.csv
+                      - paragraph [ref=e201]: 4 rows detected
+                  - article [ref=e125]:
+                    - generic [ref=e126]:
+                      - generic [ref=e127]:
+                        - heading "Item master" [level=3] [ref=e129]
+                        - generic [ref=e130]: Ready
+                      - paragraph [ref=e131]: Item costs, packs, minimums, and lead times.
+                      - generic [ref=e202]:
+                        - paragraph [ref=e203]: "Detected headers: sku, supplier, unit_cost, case_pack, moq, lead_time_days, selling_price, gross_margin_per_unit, max_stock_days, shelf_life_days"
+                        - paragraph [ref=e204]: Matched from common column names.
+                        - generic [ref=e205]:
+                          - generic [ref=e206]:
+                            - text: sku
+                            - combobox "sku" [ref=e207]:
+                              - option "Select column"
+                              - option "sku" [selected]
+                              - option "supplier"
+                              - option "unit_cost"
+                              - option "case_pack"
+                              - option "moq"
+                              - option "lead_time_days"
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                          - generic [ref=e208]:
+                            - text: supplier
+                            - combobox "supplier" [ref=e209]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "supplier" [selected]
+                              - option "unit_cost"
+                              - option "case_pack"
+                              - option "moq"
+                              - option "lead_time_days"
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                          - generic [ref=e210]:
+                            - text: unit_cost
+                            - combobox "unit_cost" [ref=e211]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "supplier"
+                              - option "unit_cost" [selected]
+                              - option "case_pack"
+                              - option "moq"
+                              - option "lead_time_days"
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                          - generic [ref=e212]:
+                            - text: case_pack
+                            - combobox "case_pack" [ref=e213]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "supplier"
+                              - option "unit_cost"
+                              - option "case_pack" [selected]
+                              - option "moq"
+                              - option "lead_time_days"
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                          - generic [ref=e214]:
+                            - text: moq
+                            - combobox "moq" [ref=e215]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "supplier"
+                              - option "unit_cost"
+                              - option "case_pack"
+                              - option "moq" [selected]
+                              - option "lead_time_days"
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                          - generic [ref=e216]:
+                            - text: lead_time_days
+                            - combobox "lead_time_days" [ref=e217]:
+                              - option "Select column"
+                              - option "sku"
+                              - option "supplier"
+                              - option "unit_cost"
+                              - option "case_pack"
+                              - option "moq"
+                              - option "lead_time_days" [selected]
+                              - option "selling_price"
+                              - option "gross_margin_per_unit"
+                              - option "max_stock_days"
+                              - option "shelf_life_days"
+                        - paragraph [ref=e218]: Required columns are mapped for this file.
+                    - generic [ref=e133]:
+                      - paragraph [ref=e134]: Source file
+                      - paragraph [ref=e219]: item_master.csv
+                      - paragraph [ref=e220]: 4 rows detected
+  - button "Open Next.js Dev Tools" [ref=e140] [cursor=pointer]:
+    - img [ref=e141]
+  - alert [ref=e144]

@@ -1,0 +1,17 @@
+- generic [ref=e3]:
+  - group [ref=e4]:
+    - generic "Stow Results Menu" [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - paragraph [ref=e8]: Stow
+          - paragraph [ref=e9]: Results
+        - generic [ref=e10]: Menu
+  - main [ref=e11]:
+    - generic [ref=e13]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - paragraph [ref=e17]: Binding Constraint
+          - heading "Run detail" [level=2] [ref=e18]
+          - paragraph [ref=e19]: Review the files, settings, and decision behind this supplier buy.
+        - generic [ref=e20]: "22222222"
+      - generic [ref=e21]: Loading this supplier review...

@@ -1,0 +1,144 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Stow
+      - heading "Supplier planning" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Queue, inspect, and export supplier buys from one shared workspace.
+    - navigation [ref=e9]:
+      - paragraph [ref=e10]: Workspace
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "Runs" [ref=e13] [cursor=pointer]:
+            - /url: /runs
+        - listitem [ref=e14]:
+          - link "New run" [ref=e15] [cursor=pointer]:
+            - /url: /runs/new
+        - listitem [ref=e16]:
+          - link "Results" [ref=e17] [cursor=pointer]:
+            - /url: /runs/22222222-2222-2222-2222-222222222222
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: Working mode
+      - paragraph [ref=e20]: "Keep the decision narrow: one supplier, one budget, one clear export."
+  - main [ref=e21]:
+    - generic [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: Binding Constraint
+          - heading "One supplier at a time" [level=2] [ref=e28]
+          - paragraph [ref=e29]: "Keep the decision narrow: what to buy now, what can wait, and what the budget cannot cover."
+        - generic [ref=e30]: Intake
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - paragraph [ref=e33]: New run
+          - heading "Build the next supplier review." [level=2] [ref=e34]
+          - paragraph [ref=e35]: Add one workbook or a batch of exports, review any mapping issues, and queue the run when the desk is ready.
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - paragraph [ref=e40]: Batch intake
+                - heading "Add planning files" [level=3] [ref=e41]
+                - paragraph [ref=e42]: Drop one workbook or a batch of exports. We'll sort them into the planner inputs.
+              - generic [ref=e43]: 0 / 4 ready
+            - generic [ref=e44]:
+              - generic [ref=e45]:
+                - paragraph [ref=e46]: Intake controls
+                - paragraph [ref=e47]: 0 files added. You can add CSV, TSV, or spreadsheet files in any mix.
+              - generic [ref=e48]:
+                - generic [ref=e49] [cursor=pointer]: Add planning files
+                - button "Add planning files" [ref=e50]
+                - button "Clear intake" [ref=e51]
+          - generic [ref=e52]:
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - paragraph [ref=e56]: Run settings
+                - heading "Supplier + settings" [level=3] [ref=e57]
+              - generic [ref=e58]:
+                - paragraph [ref=e59]: Workspace
+                - paragraph [ref=e60]: Loading workspace...
+                - paragraph [ref=e61]: Checking the active workspace in this browser.
+              - generic [ref=e62]:
+                - text: Supplier
+                - combobox "Supplier" [ref=e63]:
+                  - option "North Dock Supply" [selected]
+                  - option "Harbor Side Outlet"
+                  - option "Anchor Ridge Imports"
+              - generic [ref=e64]:
+                - generic [ref=e65]:
+                  - text: Cash budget
+                  - textbox "Cash budget" [ref=e66]: "180"
+                - generic [ref=e67]:
+                  - text: Review period (days)
+                  - textbox "Review period (days)" [ref=e68]: "14"
+              - generic [ref=e69]:
+                - generic [ref=e70]:
+                  - text: Target service level
+                  - textbox "Target service level" [ref=e71]: 95%
+                - generic [ref=e72]:
+                  - text: Risk mode
+                  - generic [ref=e73]:
+                    - button "Conservative" [ref=e74]
+                    - button "Aggressive" [ref=e75]
+              - generic [ref=e76]:
+                - paragraph [ref=e77]: 0 of 4 inputs ready
+                - paragraph [ref=e78]: Loading workspace details.
+              - button "Run supplier review" [disabled] [ref=e79]
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - paragraph [ref=e84]: Source files
+                - generic [ref=e86]: No files added yet.
+              - generic [ref=e87]:
+                - paragraph [ref=e89]: Detected planner inputs
+                - generic [ref=e90]:
+                  - article [ref=e91]:
+                    - generic [ref=e92]:
+                      - generic [ref=e93]:
+                        - generic [ref=e94]:
+                          - paragraph [ref=e95]: Required input
+                          - heading "sales history" [level=3] [ref=e96]
+                        - generic [ref=e97]: Missing
+                      - paragraph [ref=e98]: Recent sales by SKU and day.
+                      - generic [ref=e99]: Missing from the current batch. Add another file or workbook.
+                    - generic [ref=e100]:
+                      - paragraph [ref=e101]: Source file
+                      - paragraph [ref=e102]: Not detected yet.
+                      - paragraph [ref=e103]: Waiting for a matching file.
+                  - article [ref=e104]:
+                    - generic [ref=e105]:
+                      - generic [ref=e106]:
+                        - generic [ref=e107]:
+                          - paragraph [ref=e108]: Required input
+                          - heading "inventory on hand" [level=3] [ref=e109]
+                        - generic [ref=e110]: Missing
+                      - paragraph [ref=e111]: Current stock on hand by SKU.
+                      - generic [ref=e112]: Missing from the current batch. Add another file or workbook.
+                    - generic [ref=e113]:
+                      - paragraph [ref=e114]: Source file
+                      - paragraph [ref=e115]: Not detected yet.
+                      - paragraph [ref=e116]: Waiting for a matching file.
+                  - article [ref=e117]:
+                    - generic [ref=e118]:
+                      - generic [ref=e119]:
+                        - generic [ref=e120]:
+                          - paragraph [ref=e121]: Required input
+                          - heading "open inbound" [level=3] [ref=e122]
+                        - generic [ref=e123]: Missing
+                      - paragraph [ref=e124]: Open inbound stock with expected arrival dates.
+                      - generic [ref=e125]: Missing from the current batch. Add another file or workbook.
+                    - generic [ref=e126]:
+                      - paragraph [ref=e127]: Source file
+                      - paragraph [ref=e128]: Not detected yet.
+                      - paragraph [ref=e129]: Waiting for a matching file.
+                  - article [ref=e130]:
+                    - generic [ref=e131]:
+                      - generic [ref=e132]:
+                        - generic [ref=e133]:
+                          - paragraph [ref=e134]: Required input
+                          - heading "item master" [level=3] [ref=e135]
+                        - generic [ref=e136]: Missing
+                      - paragraph [ref=e137]: Item costs, packs, minimums, and lead times.
+                      - generic [ref=e138]: Missing from the current batch. Add another file or workbook.
+                    - generic [ref=e139]:
+                      - paragraph [ref=e140]: Source file
+                      - paragraph [ref=e141]: Not detected yet.
+                      - paragraph [ref=e142]: Waiting for a matching file.

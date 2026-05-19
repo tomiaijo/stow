@@ -1,0 +1,5 @@
+sku,supplier,unit_cost,case_pack,moq,lead_time_days,selling_price,gross_margin_per_unit,max_stock_days,shelf_life_days
+ALP-ROPE-01,North Dock Supply,5.0,6,12,10,18.0,8.0,45,
+BRC-CRATE-02,North Dock Supply,12.0,4,8,7,28.0,11.0,40,
+CIT-KIT-03,North Dock Supply,3.5,10,20,14,9.0,4.0,35,
+DUS-MUG-01,Harbor Side Outlet,7.0,6,12,9,16.0,6.0,30,

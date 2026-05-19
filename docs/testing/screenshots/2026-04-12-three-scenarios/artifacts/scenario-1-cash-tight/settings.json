@@ -1,0 +1,7 @@
+{
+  "supplier": "North Dock Supply",
+  "cashBudget": 180,
+  "reviewPeriodDays": 14,
+  "targetServiceLevel": 0.95,
+  "riskMode": "aggressive"
+}

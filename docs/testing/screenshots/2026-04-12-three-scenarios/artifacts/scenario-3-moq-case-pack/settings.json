@@ -1,0 +1,7 @@
+{
+  "supplier": "Anchor Ridge Imports",
+  "cashBudget": 500,
+  "reviewPeriodDays": 14,
+  "targetServiceLevel": 0.95,
+  "riskMode": "conservative"
+}

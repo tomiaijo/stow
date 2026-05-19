@@ -1,0 +1,3 @@
+sku,supplier,unit_cost,case_pack,moq,lead_time_days,gross_margin_per_unit
+HP-100,Anchor Ridge Imports,1.5,24,48,7,3
+HP-200,Anchor Ridge Imports,2,12,12,7,2

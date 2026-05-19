@@ -1,0 +1,7 @@
+{
+  "supplier": "Harbor Side Outlet",
+  "cashBudget": 400,
+  "reviewPeriodDays": 14,
+  "targetServiceLevel": 0.95,
+  "riskMode": "conservative"
+}

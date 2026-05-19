@@ -1,0 +1,66 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Stow
+      - heading "Supplier planning" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Queue, inspect, and export supplier buys from one shared workspace.
+    - navigation [ref=e9]:
+      - paragraph [ref=e10]: Workspace
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "Runs" [ref=e13] [cursor=pointer]:
+            - /url: /runs
+        - listitem [ref=e14]:
+          - link "New run" [ref=e15] [cursor=pointer]:
+            - /url: /runs/new
+        - listitem [ref=e16]:
+          - link "Results" [ref=e17] [cursor=pointer]:
+            - /url: /runs/22222222-2222-2222-2222-222222222222
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: Working mode
+      - paragraph [ref=e20]: "Keep the decision narrow: one supplier, one budget, one clear export."
+  - main [ref=e21]:
+    - generic [ref=e23]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: Binding Constraint
+          - heading "Cash budget" [level=2] [ref=e28]
+          - paragraph [ref=e29]: Cash is the tightest limit in the latest supplier review, so every line had to earn its place.
+        - generic [ref=e30]: Today
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - paragraph [ref=e34]: Runs desk
+            - heading "Supplier reviews" [level=2] [ref=e35]
+            - paragraph [ref=e36]: See what is ready, what is still calculating, and where the last buy hit a limit.
+          - link "New review" [ref=e37] [cursor=pointer]:
+            - /url: /runs/new
+        - generic [ref=e38]:
+          - article [ref=e39]:
+            - generic [ref=e40]:
+              - paragraph [ref=e41]: Cash deployed
+              - paragraph [ref=e42]: EUR 160 / 180
+              - paragraph [ref=e43]: Used in the last supplier review
+          - article [ref=e44]:
+            - generic [ref=e45]:
+              - paragraph [ref=e46]: Stockouts avoided
+              - paragraph [ref=e47]: 2 of 3 at risk
+              - paragraph [ref=e48]: Shortage lines covered by the recommendation
+          - article [ref=e49]:
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: Projected margin
+              - paragraph [ref=e52]: EUR 224
+              - paragraph [ref=e53]: Gross margin protected by the selected lines
+        - table [ref=e56]:
+          - rowgroup [ref=e57]:
+            - row "Supplier Budget Status Decision frame Buyer" [ref=e58]:
+              - columnheader "Supplier" [ref=e59]
+              - columnheader "Budget" [ref=e60]
+              - columnheader "Status" [ref=e61]
+              - columnheader "Decision frame" [ref=e62]
+              - columnheader "Buyer" [ref=e63]
+          - rowgroup [ref=e64]:
+            - row "No supplier reviews yet. Start a new review to build the first buy for this workspace." [ref=e65]:
+              - cell "No supplier reviews yet. Start a new review to build the first buy for this workspace." [ref=e66]:
+                - paragraph [ref=e67]: No supplier reviews yet.
+                - paragraph [ref=e68]: Start a new review to build the first buy for this workspace.

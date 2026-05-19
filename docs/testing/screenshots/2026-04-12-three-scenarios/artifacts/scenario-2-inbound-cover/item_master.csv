@@ -1,0 +1,4 @@
+sku,supplier,unit_cost,case_pack,moq,lead_time_days,gross_margin_per_unit
+BM-100,Harbor Side Outlet,4,10,20,7,6
+BM-200,Harbor Side Outlet,2,12,12,7,4
+BM-300,Harbor Side Outlet,3,6,6,5,3

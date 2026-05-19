@@ -1,0 +1,27 @@
+{
+  "name": "stow-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.27.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:web": "pnpm --filter @stow/web dev",
+    "lint": "pnpm -r lint",
+    "queue:example": "node ./scripts/queue-example-run.mjs",
+    "supabase:init": "pnpm dlx supabase init --yes",
+    "supabase:start": "pnpm dlx supabase start",
+    "supabase:status": "pnpm dlx supabase status -o env",
+    "supabase:stop": "pnpm dlx supabase stop",
+    "test": "pnpm -r test",
+    "test:web": "pnpm --filter @stow/web test",
+    "test:shared": "pnpm --filter @stow/shared test",
+    "test:worker": "cd services/worker && uv run pytest -q",
+    "typecheck": "pnpm -r typecheck",
+    "worker:poll-once": "cd services/worker && uv run python -m stow_worker.main poll --once",
+    "worker:sample": "cd services/worker && uv run python -m stow_worker.main --sales ../../examples/sales.csv --inventory ../../examples/inventory.csv --inbound ../../examples/inbound.csv --item-master ../../examples/item_master.csv --supplier \"North Dock Supply\" --cash-budget 180 --review-period-days 14 --service-level 0.95 --risk-mode aggressive"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-05-18",
+  "baseUrl": "http://localhost:3100",
+  "mailApiBase": "http://127.0.0.1:56324",
+  "email": "manual-1779101468465@example.com",
+  "orgName": "Manual MVP 468465",
+  "runId": "09197252-2fc7-4ce5-8014-2cc9fb42c267",
+  "exportArtifact": "docs/testing/screenshots/2026-05-18-manual-mvp/artifacts/manual-export.csv",
+  "screenshots": [
+    "docs/testing/screenshots/2026-05-18-manual-mvp/01-sign-in.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/02-sign-in-code-requested.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/03-setup-authenticated.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/04-runs-empty-workspace.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/05-new-run-empty.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/06-new-run-ready.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/07-runs-queued-banner.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/08-run-detail-queued.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/09-results-completed.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/10-results-inspect-cit-kit.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/11-runs-history-completed.png",
+    "docs/testing/screenshots/2026-05-18-manual-mvp/12-run-reopened-from-history.png"
+  ],
+  "observations": [
+    "Mailpit message Q2dNWoi7X8f7qt8mnYF4UB delivered a six-digit code for manual-1779101468465@example.com."
+  ],
+  "workerRuns": [
+    {
+      "attempt": 1,
+      "stdout": "> stow-workspace@ worker:poll-once /Users/tomiaijo/stow\n> cd services/worker && uv run python -m stow_worker.main poll --once\n\n{\"status\": \"completed\", \"run_id\": \"09197252-2fc7-4ce5-8014-2cc9fb42c267\"}",
+      "stderr": ""
+    }
+  ],
+  "consoleMessages": [
+    {
+      "type": "warning",
+      "text": "GoTrueClient@sb-127-auth-token:1 (2.103.0) 2026-05-18T10:51:11.679Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key."
+    },
+    {
+      "type": "warning",
+      "text": "GoTrueClient@sb-127-auth-token:2 (2.103.0) 2026-05-18T10:51:12.312Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: stow-worker
+  labels:
+    app.kubernetes.io/name: stow-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: stow-worker
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: stow-worker
+    spec:
+      containers:
+        - name: worker
+          image: ghcr.io/example/stow-worker:latest
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - secretRef:
+                name: stow-worker-secrets
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          command:
+            - uv
+            - run
+            - --frozen
+            - --no-dev
+            - python
+            - -m
+            - stow_worker.main
+          args:
+            - poll
+            - --interval-seconds
+            - "10"

@@ -1,0 +1,266 @@
+[
+  {
+    "scenario": "scenario-1-cash-tight",
+    "run": {
+      "id": "f4a78cfa-254f-479f-80ce-4189543df71e",
+      "org_id": "08bb8543-ee98-4230-9168-7239c14afcae",
+      "created_by": "f213be6a-5339-4c94-85f8-59d38c4d05e3",
+      "supplier_name": "North Dock Supply",
+      "status": "completed",
+      "cash_budget": 180,
+      "review_period_days": 14,
+      "target_service_level": 0.95,
+      "risk_mode": "aggressive",
+      "created_at": "2026-04-12T09:29:19.146+00:00",
+      "started_at": "2026-04-12T09:29:24.900684+00:00",
+      "finished_at": "2026-04-12T09:29:24.900684+00:00",
+      "error_message": null,
+      "locked_at": null,
+      "locked_by": null
+    },
+    "recommendations": [
+      {
+        "sku": "ND-100",
+        "recommended_qty": 60,
+        "spend": 120,
+        "projected_cover_days_after_order": 17.3,
+        "expected_margin_protected": 60,
+        "binding_reason": "Cash budget keeps the recommendation focused on the highest-value units.",
+        "explanation": {
+          "budget_used": 120,
+          "stockout_risk": 1,
+          "current_cover_days": 2.3,
+          "expected_margin_protected": 60,
+          "projected_stockout_date_if_no_order": "2026-04-12"
+        }
+      },
+      {
+        "sku": "ND-200",
+        "recommended_qty": 40,
+        "spend": 60,
+        "projected_cover_days_after_order": 15.8,
+        "expected_margin_protected": 40,
+        "binding_reason": "Order quantity covers the projected shortage across the protection window.",
+        "explanation": {
+          "budget_used": 180,
+          "stockout_risk": 1,
+          "current_cover_days": 2.5,
+          "expected_margin_protected": 40,
+          "projected_stockout_date_if_no_order": "2026-04-13"
+        }
+      },
+      {
+        "sku": "ND-300",
+        "recommended_qty": 0,
+        "spend": 0,
+        "projected_cover_days_after_order": 2,
+        "expected_margin_protected": 0,
+        "binding_reason": "Budget is better spent on higher-return SKUs.",
+        "explanation": {
+          "budget_used": 180,
+          "stockout_risk": 1,
+          "current_cover_days": 1.9,
+          "expected_margin_protected": 0,
+          "projected_stockout_date_if_no_order": "2026-04-12"
+        }
+      }
+    ],
+    "forecasts": [
+      {
+        "sku": "ND-100",
+        "chosen_model": "croston",
+        "demand_mean": 85.15,
+        "demand_std": 4.99,
+        "current_cover_days": 2.3,
+        "projected_stockout_date_if_no_order": "2026-04-12",
+        "stockout_risk": 1
+      },
+      {
+        "sku": "ND-200",
+        "chosen_model": "croston",
+        "demand_mean": 60.82,
+        "demand_std": 3.65,
+        "current_cover_days": 2.5,
+        "projected_stockout_date_if_no_order": "2026-04-13",
+        "stockout_risk": 1
+      },
+      {
+        "sku": "ND-300",
+        "chosen_model": "croston",
+        "demand_mean": 44.6,
+        "demand_std": 2.55,
+        "current_cover_days": 1.9,
+        "projected_stockout_date_if_no_order": "2026-04-12",
+        "stockout_risk": 1
+      }
+    ]
+  },
+  {
+    "scenario": "scenario-2-inbound-cover",
+    "run": {
+      "id": "f5e543c6-602d-491e-b64e-81e7dfc85c5b",
+      "org_id": "08bb8543-ee98-4230-9168-7239c14afcae",
+      "created_by": "f213be6a-5339-4c94-85f8-59d38c4d05e3",
+      "supplier_name": "Harbor Side Outlet",
+      "status": "completed",
+      "cash_budget": 400,
+      "review_period_days": 14,
+      "target_service_level": 0.95,
+      "risk_mode": "conservative",
+      "created_at": "2026-04-12T09:30:04.646+00:00",
+      "started_at": "2026-04-12T09:30:10.535643+00:00",
+      "finished_at": "2026-04-12T09:30:10.535643+00:00",
+      "error_message": null,
+      "locked_at": null,
+      "locked_by": null
+    },
+    "recommendations": [
+      {
+        "sku": "BM-200",
+        "recommended_qty": 36,
+        "spend": 72,
+        "projected_cover_days_after_order": 20.2,
+        "expected_margin_protected": 36,
+        "binding_reason": "Order quantity covers the projected shortage across the protection window.",
+        "explanation": {
+          "budget_used": 72,
+          "stockout_risk": 1,
+          "current_cover_days": 2.3,
+          "expected_margin_protected": 36,
+          "projected_stockout_date_if_no_order": "2026-04-12"
+        }
+      },
+      {
+        "sku": "BM-100",
+        "recommended_qty": 0,
+        "spend": 0,
+        "projected_cover_days_after_order": 23.7,
+        "expected_margin_protected": 0,
+        "binding_reason": "Current stock already covers the protection window.",
+        "explanation": {
+          "budget_used": 0,
+          "stockout_risk": 0.0148,
+          "current_cover_days": 3.7,
+          "expected_margin_protected": 0,
+          "projected_stockout_date_if_no_order": "2026-05-04"
+        }
+      },
+      {
+        "sku": "BM-300",
+        "recommended_qty": 0,
+        "spend": 0,
+        "projected_cover_days_after_order": 49.3,
+        "expected_margin_protected": 0,
+        "binding_reason": "Current stock already covers the protection window.",
+        "explanation": {
+          "budget_used": 72,
+          "stockout_risk": 0,
+          "current_cover_days": 28,
+          "expected_margin_protected": 0,
+          "projected_stockout_date_if_no_order": "2026-05-29"
+        }
+      }
+    ],
+    "forecasts": [
+      {
+        "sku": "BM-100",
+        "chosen_model": "croston",
+        "demand_mean": 106.44,
+        "demand_std": 6.23,
+        "current_cover_days": 3.7,
+        "projected_stockout_date_if_no_order": "2026-05-04",
+        "stockout_risk": 0.0148
+      },
+      {
+        "sku": "BM-200",
+        "chosen_model": "croston",
+        "demand_mean": 42.58,
+        "demand_std": 2.49,
+        "current_cover_days": 2.3,
+        "projected_stockout_date_if_no_order": "2026-04-12",
+        "stockout_risk": 1
+      },
+      {
+        "sku": "BM-300",
+        "chosen_model": "croston",
+        "demand_mean": 19.26,
+        "demand_std": 1.19,
+        "current_cover_days": 28,
+        "projected_stockout_date_if_no_order": "2026-05-29",
+        "stockout_risk": 0
+      }
+    ]
+  },
+  {
+    "scenario": "scenario-3-moq-case-pack",
+    "run": {
+      "id": "b3ab3782-8f94-43ee-ae50-056d801c43d0",
+      "org_id": "08bb8543-ee98-4230-9168-7239c14afcae",
+      "created_by": "f213be6a-5339-4c94-85f8-59d38c4d05e3",
+      "supplier_name": "Anchor Ridge Imports",
+      "status": "completed",
+      "cash_budget": 500,
+      "review_period_days": 14,
+      "target_service_level": 0.95,
+      "risk_mode": "conservative",
+      "created_at": "2026-04-12T09:30:49.58+00:00",
+      "started_at": "2026-04-12T09:30:56.369907+00:00",
+      "finished_at": "2026-04-12T09:30:56.369907+00:00",
+      "error_message": null,
+      "locked_at": null,
+      "locked_by": null
+    },
+    "recommendations": [
+      {
+        "sku": "HP-100",
+        "recommended_qty": 48,
+        "spend": 72,
+        "projected_cover_days_after_order": 55.2,
+        "expected_margin_protected": 13.66,
+        "binding_reason": "MOQ and case pack set the first feasible order quantity.",
+        "explanation": {
+          "budget_used": 72,
+          "stockout_risk": 1,
+          "current_cover_days": 7.5,
+          "expected_margin_protected": 13.66,
+          "projected_stockout_date_if_no_order": "2026-04-18"
+        }
+      },
+      {
+        "sku": "HP-200",
+        "recommended_qty": 0,
+        "spend": 0,
+        "projected_cover_days_after_order": 39.5,
+        "expected_margin_protected": 0,
+        "binding_reason": "Current stock already covers the protection window.",
+        "explanation": {
+          "budget_used": 72,
+          "stockout_risk": 0,
+          "current_cover_days": 37.3,
+          "expected_margin_protected": 0,
+          "projected_stockout_date_if_no_order": "2026-05-19"
+        }
+      }
+    ],
+    "forecasts": [
+      {
+        "sku": "HP-100",
+        "chosen_model": "croston",
+        "demand_mean": 21.29,
+        "demand_std": 1.25,
+        "current_cover_days": 7.5,
+        "projected_stockout_date_if_no_order": "2026-04-18",
+        "stockout_risk": 1
+      },
+      {
+        "sku": "HP-200",
+        "chosen_model": "croston",
+        "demand_mean": 21.29,
+        "demand_std": 1.25,
+        "current_cover_days": 37.3,
+        "projected_stockout_date_if_no_order": "2026-05-19",
+        "stockout_risk": 0
+      }
+    ]
+  }
+]

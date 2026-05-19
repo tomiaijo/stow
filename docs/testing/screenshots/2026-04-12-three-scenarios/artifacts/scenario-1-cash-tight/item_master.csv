@@ -1,0 +1,4 @@
+sku,supplier,unit_cost,case_pack,moq,lead_time_days,gross_margin_per_unit
+ND-100,North Dock Supply,2,6,12,7,5
+ND-200,North Dock Supply,1.5,10,10,6,2.5
+ND-300,North Dock Supply,3,8,8,8,1.5

@@ -1,0 +1,2 @@
+"""Stow worker package."""
+

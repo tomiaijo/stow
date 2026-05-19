@@ -1,0 +1,30 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - paragraph [ref=e7]: Stow
+        - heading "Build the next supplier buy without losing the trail." [level=1] [ref=e8]
+        - paragraph [ref=e9]: Review one supplier at a time, keep the budget decision visible, and leave with an export that the rest of the team can trust.
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: What this handles
+        - list [ref=e12]:
+          - listitem [ref=e13]: Weekly replenishment and shortage triage for one supplier at a time.
+          - listitem [ref=e14]: Recent sales, stock on hand, inbound stock, and item details.
+          - listitem [ref=e15]: A clear handoff from recommendation to export without losing the reasoning.
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - paragraph [ref=e18]: Access
+      - heading "Use the email link or the six-digit code." [level=2] [ref=e19]
+      - paragraph [ref=e20]: We send both in the same email. Use whichever is faster when you are getting started.
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - text: Work email
+        - textbox "Work email" [ref=e24]: ops@northridge.example
+      - button "Send magic link" [ref=e25]
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - text: Email code
+          - textbox "Email code" [ref=e28]
+        - button "Verify code" [ref=e29]
+      - paragraph [ref=e30]: Enter your work email. We'll send a sign-in link and a six-digit code.
+    - paragraph [ref=e31]: After sign-in, you'll return to workspace setup.

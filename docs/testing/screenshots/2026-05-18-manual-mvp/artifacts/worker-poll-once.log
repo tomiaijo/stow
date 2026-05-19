@@ -1,0 +1,5 @@
+# attempt 1
+> stow-workspace@ worker:poll-once /Users/tomiaijo/stow
+> cd services/worker && uv run python -m stow_worker.main poll --once
+
+{"status": "completed", "run_id": "09197252-2fc7-4ce5-8014-2cc9fb42c267"}
